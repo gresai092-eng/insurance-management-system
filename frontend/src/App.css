@@ -1,0 +1,32 @@
+.container {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+}
+
+
+table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+
+th {
+    background-color: #222;
+    color: white;
+    padding: 12px;
+}
+
+
+td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+
+button {
+    padding: 10px 20px;
+    margin: 20px;
+    cursor: pointer;
+}

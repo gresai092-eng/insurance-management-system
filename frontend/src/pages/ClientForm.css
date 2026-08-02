@@ -1,0 +1,193 @@
+.form-container{
+
+
+    width:80%;
+
+    margin:50px auto;
+
+
+}
+
+
+
+.form-card{
+
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,0.08);
+
+
+}
+
+
+
+.form-card h1{
+
+
+    color:#111827;
+
+    font-size:36px;
+
+
+}
+
+
+
+.form-subtitle{
+
+
+    color:#6b7280;
+
+    margin-bottom:35px;
+
+
+}
+
+
+
+.form-grid{
+
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:25px;
+
+
+}
+
+
+
+label{
+
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:600;
+
+    color:#374151;
+
+
+}
+
+
+
+input{
+
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d1d5db;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+
+}
+
+
+
+input:focus{
+
+
+    outline:none;
+
+    border-color:#2563eb;
+
+
+}
+
+
+
+.full-input{
+
+
+    margin-top:10px;
+
+
+}
+
+
+
+.form-buttons{
+
+
+    margin-top:35px;
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:20px;
+
+
+}
+
+
+
+.save-btn{
+
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+
+}
+
+
+
+.cancel-btn{
+
+
+    background:#6b7280;
+
+    color:white;
+
+    border:none;
+
+    padding:14px 30px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+
+}
+
+
+
+.save-btn:hover{
+
+    background:#1d4ed8;
+
+}
+
+
+
+.cancel-btn:hover{
+
+    background:#4b5563;
+
+}
